@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ОТ СТРУКТУРЫ К СМЫСЛУ: Зафиксированная семантическая база и предварительное семантическое чтение Фестского диска — Archetypal Linguistics Lab</title>
+
+  <meta name="description" content="Русская контрольная редакция препринта Армана Ревазяна: зафиксированная семантическая база (Версия 1) для 45 знаков Фестского диска, трёх фонетических составных блоков и предварительное семантическое чтение сторон A и B.">
+
+  <link rel="canonical" href="https://allaboratory.github.io/ru/phaistos-disc/from-structure-to-meaning.html">
+  <link rel="icon" type="image/png" href="/36 AM.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
+
+  <meta name="citation_title" content="ОТ СТРУКТУРЫ К СМЫСЛУ: Зафиксированная семантическая база и предварительное семантическое чтение Фестского диска">
+  <meta name="citation_author" content="Arman Revazyan">
+  <meta name="citation_publication_date" content="2026/12/13">
+  <meta name="citation_doi" content="10.5281/zenodo.25155218">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "ОТ СТРУКТУРЫ К СМЫСЛУ: Зафиксированная семантическая база и предварительное семантическое чтение Фестского диска",
+    "author": {
+      "@type": "Person",
+      "name": "Arman Revazyan",
+      "sameAs": "https://orcid.org/0009-0003-4015-9059"
+    },
+    "datePublished": "2026-12-13",
+    "inLanguage": "ru",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Archetypal Linguistics Lab (ALL)"
+    },
+    "sameAs": "https://doi.org/10.5281/zenodo.25155218"
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: #202020;
+      background: #f5f4f1;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.72;
+      font-size: 18px;
+    }
+
+    a {
+      color: #173f73;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #0d2747;
+    }
+
+    .site-header {
+      background: #fff;
+      border-bottom: 1px solid #dedbd5;
+    }
+
+    .site-header-inner {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border: 1px solid #e3e0db;
+      text-decoration: none;
+      font: 32px/1 Georgia, serif;
+      color: #4a4a4a;
+      background: #fafafa;
+    }
+
+    .lab-name {
+      font-size: 28px;
+      font-weight: 700;
+      color: #111;
+      text-decoration: none;
+    }
+
+    main {
+      width: min(920px, calc(100% - 40px));
+      margin: 54px auto 80px;
+      background: #fff;
+      border: 1px solid #e0ddd7;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, .035);
+    }
+
+    .article-header {
+      padding: 46px 68px 42px;
+      border-bottom: 1px solid #e5e2dc;
+    }
+
+    .kicker {
+      margin: 0 0 12px;
+      font-size: 16px;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+      color: #67635d;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      color: #111;
+      font-size: clamp(30px, 3.8vw, 42px);
+      line-height: 1.12;
+      letter-spacing: -.02em;
+      font-weight: 700;
+    }
+
+    .author {
+      margin: 26px 0 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .affiliation {
+      margin: 2px 0 0;
+      color: #66615a;
+      font-size: 16px;
+    }
+
+    .publication-meta {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid #ece9e3;
+      display: grid;
+      gap: 5px;
+      font-size: 15px;
+      color: #5e5a54;
+    }
+
+    .front-matter {
+      padding: 42px 68px 20px;
+    }
+
+    .abstract-box {
+      border-left: 4px solid #bbb3a6;
+      padding: 2px 0 2px 22px;
+      margin-bottom: 28px;
+    }
+
+    .abstract-box h2 {
+      border: 0;
+      margin: 0 0 12px;
+      padding: 0;
+      font-size: 22px;
+    }
+
+    .abstract-box p {
+      margin: 0;
+      text-align: justify;
+    }
+
+    .keywords {
+      font-size: 16px;
+      color: #504d48;
+    }
+
+    details {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border: 1px solid #e1ded8;
+      background: #faf9f6;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    details p {
+      font-size: 16px;
+      line-height: 1.62;
+      text-align: justify;
+    }
+
+    .toc {
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid #e7e4de;
+    }
+
+    .toc h2 {
+      border: 0;
+      margin: 0 0 16px;
+      padding: 0;
+      font-size: 22px;
+    }
+
+    .toc ol {
+      columns: 2;
+      column-gap: 42px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .toc li {
+      break-inside: avoid;
+      margin: 0 0 9px;
+    }
+
+    .toc a {
+      text-decoration: none;
+    }
+
+    .article-body {
+      padding: 18px 68px 58px;
+    }
+
+    .article-body p {
+      margin: 0 0 1.05em;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .article-body h2 {
+      margin: 2.25em 0 .8em;
+      padding-top: 18px;
+      border-top: 1px solid #ebe8e2;
+      font-size: 26px;
+      line-height: 1.35;
+      color: #171717;
+    }
+
+    .article-body h3 {
+      margin: 1.6em 0 .6em;
+      font-size: 20px;
+      line-height: 1.35;
+      color: #222;
+    }
+
+    .article-body h2 span.section-no {
+      color: #777169;
+      font-weight: 400;
+    }
+
+    .article-list,
+    .numbered-list {
+      margin: .5em 0 1.25em;
+      padding-left: 1.35em;
+    }
+
+    .article-list li,
+    .numbered-list li {
+      margin: .45em 0;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .table-caption {
+      margin: 26px 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #333;
+      text-align: left !important;
+    }
+
+    .table-note {
+      margin: -22px 0 28px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #555;
+      text-align: justify;
+    }
+
+    .table-wrap {
+      width: 100%;
+      margin: 10px 0 34px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.42;
+      background: #fff;
+    }
+
+    th,
+    td {
+      border: 1px solid #7f7f7f;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    th {
+      background: #d9e2f3;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    td.center {
+      text-align: center;
+    }
+
+    td.row-label {
+      background: #f2f2f2;
+      font-weight: 700;
+      text-align: center;
+      width: 48px;
+    }
+
+    .glyph {
+      font-family: "Noto Sans Symbols 2", "Segoe UI Historic", "Apple Symbols", serif;
+      font-size: 26px;
+      line-height: 1.1;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .glyph-seq {
+      font-family: "Noto Sans Symbols 2", "Segoe UI Historic", "Apple Symbols", serif;
+      font-size: 24px;
+      letter-spacing: 3px;
+      line-height: 1.2;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .seq-col {
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 13.5px;
+      white-space: nowrap;
+      vertical-align: top;
+    }
+
+    .reading-col {
+      vertical-align: top;
+    }
+
+    .references {
+      padding: 0 68px 54px;
+    }
+
+    .references h2 {
+      margin: 0 0 22px;
+      padding-top: 32px;
+      border-top: 2px solid #34312d;
+      font-size: 28px;
+    }
+
+    .references-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .references-list li {
+      margin: 0 0 14px;
+      font-size: 15px;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    .materials {
+      margin: 0 68px 54px;
+      padding: 28px 30px 30px;
+      border: 1px solid #ddd8d0;
+      background: #faf9f6;
+    }
+
+    .materials h2 {
+      margin: 0 0 14px;
+      font-size: 28px;
+      color: #171717;
+    }
+
+    .materials p {
+      margin: 0 0 24px;
+      color: #5b5650;
+    }
+
+    .materials-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 1px solid #173f73;
+      border-radius: 3px;
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .button.primary {
+      color: #fff;
+      background: #173f73;
+    }
+
+    .button.secondary {
+      color: #173f73;
+      background: #fff;
+    }
+
+    footer {
+      width: min(920px, calc(100% - 40px));
+      margin: -52px auto 50px;
+      text-align: center;
+      color: #77716a;
+      font-size: 13px;
+    }
+
+    @media (max-width: 720px) {
+      body {
+        font-size: 17px;
+      }
+
+      .site-header-inner,
+      main,
+      footer {
+        width: min(100% - 22px, 920px);
+      }
+
+      .site-header-inner {
+        min-height: 74px;
+      }
+
+      .lab-name {
+        font-size: 20px;
+      }
+
+      .article-header,
+      .front-matter,
+      .article-body,
+      .references {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .materials {
+        margin-left: 24px;
+        margin-right: 24px;
+        padding: 24px 20px;
+      }
+
+      .article-header {
+        padding-top: 38px;
+      }
+
+      .toc ol {
+        columns: 1;
+      }
+
+      .article-body p,
+      .article-list li,
+      .numbered-list li {
+        text-align: left;
+      }
+
+      table {
+        font-size: 13px;
+      }
+
+      .materials-actions {
+        flex-direction: column;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .site-header,
+      .toc,
+      .materials,
+      footer {
+        display: none !important;
+      }
+
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .article-header,
+      .front-matter,
+      .article-body,
+      .references {
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      h2 {
+        break-after: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="back" href="/ru/phaistos-disc/" aria-label="Назад к разделу Фестский диск">‹</a>
+      <a class="lab-name" href="/ru/">Archetypal Linguistics Lab (ALL)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <header class="article-header">
+
+      <p class="kicker">ОТ СТРУКТУРЫ К СМЫСЛУ</p>
+
+      <h1>Зафиксированная семантическая база и предварительное семантическое чтение Фестского диска</h1>
+
+      <p class="author">Арман Ревазян</p>
+
+      <p class="affiliation">
+        Archetypal Linguistics Lab (ALL) — Независимая исследовательская инициатива ·
+        ORCID: <a href="https://orcid.org/0009-0003-4015-9059" target="_blank" rel="noopener">0009-0003-4015-9059</a>
+      </p>
+
+      <div class="publication-meta">
+        <div><strong>Статус:</strong> Препринт (Версия 1 · Без рецензирования · Русская контрольная редакция) · Декабрь 2026 · Лицензия: CC BY 4.0</div>
+
+        <div>
+          <strong>Английская публикация:</strong>
+          <em>From Structure to Meaning: A Locked Semantic Baseline and Preliminary Semantic Reading of the Phaistos Disc</em>, Version v1
+        </div>
+
+        <div>
+          <strong>Version DOI:</strong>
+          <a href="https://doi.org/10.5281/zenodo.25155218" target="_blank" rel="noopener">
+            10.5281/zenodo.25155218
+          </a>
+        </div>
+      </div>
+
+    </header>
+
+    <section class="front-matter">
+
+      <div class="abstract-box">
+        <h2>Аннотация</h2>
+
+        <p>
+          В настоящем препринте фиксируется замкнутая семантическая база (Версия 1) для 45 знаков Фестского диска
+          (Таблица 2А), трёх фонетических составных блоков (Таблица 2Б) и вытекающего из них предварительного
+          семантического чтения сторон A и B (Таблицы 3–4). Публикация прямо определяется как нерецензируемый
+          препринт-пререгистрация — она не является заявкой на доказанную дешифровку или завершённым лингвистическим
+          доказательством. Опираясь на четыре предшествующих исследования о пятиточечном начальном маркере, триадной
+          матрице 10×3 стороны A (из поля A13), позиционной дистрибуции пары [02–12] и иконографических параллелях
+          знака 02 (Таблица 1), данная работа отделяет семантический выход системы от реконструкции языка оригинала,
+          палеографического аппарата и иконографических параллелей, которые выносятся в последующую серию отдельных
+          статей по каждому знаку. Каждый знак закреплён вместе с базовым значением и предварительно заявленным
+          языковым механизмом, что исключает его пересмотр задним числом. Последовательное применение базы ко всем
+          60 текстовым полям даёт единое технико-астрономическое чтение, посвящённое полусферической звёздной карте,
+          измерению углов, небесному полюсу, построениям циркулем и кодированной записи. К публикации прилагаются
+          машиночитаемые CSV-датасеты.
+        </p>
+      </div>
+
+      <p class="keywords">
+        <strong>Ключевые слова:</strong>
+        Фестский диск; зафиксированная семантическая база; пререгистрация; словарь знаков;
+        триадная матрица 10×3; фонетический ребус; детерминатив; письменности бронзового века.
+      </p>
+
+      <details>
+        <summary>English abstract</summary>
+
+        <p>
+          <strong>FROM STRUCTURE TO MEANING: A LOCKED SEMANTIC BASELINE AND PRELIMINARY SEMANTIC READING OF THE PHAISTOS DISC</strong>
+        </p>
+
+        <p>
+          This preprint establishes a locked semantic baseline (Version 1) for the 45 signs of the Phaistos Disc
+          (Table 2A), three phonetic compound blocks (Table 2B), and the resulting preliminary semantic reading of
+          Sides A and B (Tables 3–4). It is explicitly presented as a non-peer-reviewed preregistration preprint
+          rather than a claim of proven decipherment or completed linguistic proof. Building on four prior studies
+          covering the five-dot opening marker, the 10×3 triadic matrix of Side A derived from field A13, the
+          positional distribution of the pair [02–12], and iconographic parallels for sign 02 (Table 1), this work
+          separates the semantic output of the system from language reconstruction, paleographic apparatus, and
+          iconographic parallels, which are deferred to a subsequent sign-by-sign article series. Each sign is locked
+          with its core value and pre-stated linguistic mechanism to prevent post hoc revision. Consistent application
+          across all 60 textual fields yields a coherent technical-astronomical reading concerning a hemispherical
+          star map, angular measurement, the celestial pole, compass constructions, and coded inscription.
+          Machine-readable CSV datasets accompany the release.
+        </p>
+
+        <p>
+          <strong>Keywords:</strong>
+          Phaistos Disc; locked semantic baseline; preregistration; sign inventory;
+          10×3 triadic matrix; phonetic rebus; determinative; Bronze Age scripts.
+        </p>
+      </details>
+
+      <nav class="toc" aria-label="Содержание статьи">
+        <h2>Содержание</h2>
+
+        <ol>
+          <li><a href="#sec-1">1. Введение и импортированные структурные предпосылки</a></li>
+          <li><a href="#sec-2">2. Методологические принципы и границы исследования</a></li>
+          <li><a href="#sec-3">3. Зафиксированный словарь знаков и фонетические составные блоки</a></li>
+          <li><a href="#sec-4">4. Предварительное семантическое чтение стороны A (10×3)</a></li>
+          <li><a href="#sec-5">5. Предварительное семантическое чтение стороны B (10×3)</a></li>
+          <li><a href="#sec-6">6. Терминология, хронологические аномалии и границы выводов</a></li>
+          <li><a href="#sec-7">7. Критерии фальсификации, версионирование и датасеты</a></li>
+          <li><a href="#sec-8">8. Список литературы</a></li>
+        </ol>
+      </nav>
+
+    </section>
+
+    <article class="article-body">
+
+      <h2 id="sec-1">
+        <span class="section-no">1.</span>
+        Введение и импортированные структурные предпосылки
+      </h2>
+
+      <p>
+        Предшествующие публикации данной серии рассматривали Фестский диск со стороны его физической,
+        иконографической и композиционной архитектуры до сплошного семантического чтения [1–4].
+        Вместо того чтобы публиковать чтения отдельных знаков разрозненно — что лишает читателя возможности
+        проверить устойчивость значений по всему корпусу надписи, — в данном препринте целиком закрепляются
+        словарь из 45 знаков, три фонетических составных блока и предварительное семантическое чтение
+        сторон A и B в виде единого эталона (Версия 1).
+      </p>
+
+      <p>
+        Чтобы чётко отделить уже опубликованные структурные результаты от новых семантических значений,
+        в Таблице 1 сведены предпосылки, импортированные из предыдущих препринтов серии на Zenodo.
+        Подробная палеография, фотографии артефакта и этимологические доказательства для отдельных знаков
+        намеренно вынесены за рамки этой базовой публикации и будут представлены в последующей серии статей
+        по каждому знаку.
+      </p>
+
+      <p class="table-caption">Таблица 1. Структурные и иконографические предпосылки, импортированные из предыдущих препринтов [1–4].</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Импортированный элемент</th>
+              <th>Результат, используемый в базе</th>
+              <th>Источник</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Пятиточечный маркер начала</td>
+              <td>Метаграфическая начальная граница (текстильная модель ткачества)</td>
+              <td>Revazyan (2026) [1] · DOI: <a href="https://doi.org/10.5281/zenodo.22236687" target="_blank" rel="noopener">10.5281/zenodo.22236687</a></td>
+            </tr>
+            <tr>
+              <td>Поле A13 (39–11) и матрица 10×3</td>
+              <td>Выделение A13 даёт симметрию 30:30; 39 = «три», 11 = «дуга»; 7/7 точных повторов сохраняют столбец mod 3</td>
+              <td>Revazyan (2026) [2] · DOI: <a href="https://doi.org/10.5281/zenodo.22653475" target="_blank" rel="noopener">10.5281/zenodo.22653475</a></td>
+            </tr>
+            <tr>
+              <td>Дистрибуция пары [02–12]</td>
+              <td>13 вхождений в начале полей; формульный адресат / этноним с классификатором</td>
+              <td>Revazyan (2026) [3] · DOI: <a href="https://doi.org/10.5281/zenodo.22673417" target="_blank" rel="noopener">10.5281/zenodo.22673417</a></td>
+            </tr>
+            <tr>
+              <td>Иконография знака 02 («Голова с перьями»)</td>
+              <td>Шлемы с жёстким гребнем бронзового века и эпиграфическая параллель с Армянского нагорья</td>
+              <td>Revazyan (2025) [4] · DOI: <a href="https://doi.org/10.5281/zenodo.17429502" target="_blank" rel="noopener">10.5281/zenodo.17429502</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+
+      <h2 id="sec-2">
+        <span class="section-no">2.</span>
+        Методологические принципы и границы исследования
+      </h2>
+
+      <h3>2.1. Многозначность знаков, омонимия и позиционные ограничения</h3>
+
+      <p>
+        Одно из главных методологических возражений против лого-пиктографических моделей Фестского диска связано
+        с риском избыточной полисемии: если одному знаку приписано несколько разных значений, возникает подозрение
+        в произвольном подборе смысла под контекст. В Таблице 2А ряд знаков действительно объединяет внешне далёкие
+        значения — например, знак 02 (этноним [X]; созвездие Волопас; обилие, множество), знак 18 (угол, наклон;
+        бог / боги), знак 22 (циркуль; снова, повторно) и знак 40 (карта / читать).
+      </p>
+
+      <p>
+        В рамках предлагаемой модели такие объединения не являются произвольными. Они обусловлены тем, что в языке
+        автора диска соответствующие слова и названия являются омонимами, омофонами, близкими по звучанию формами
+        (фонетический ребус) либо принадлежат одному семантическому гнезду. Принципиально важно, что выбор
+        конкретного значения в каждом поле жёстко задаётся позицией знака и ближайшим контекстом, а не свободным
+        выбором исследователя. Знак 02 демонстрирует это ограничение во всех 19 своих вхождениях:
+      </p>
+
+      <ul class="article-list">
+        <li>
+          В паре со знаком 12 (13 вхождений: A1, A5, A8, A10, A12, A16, A17, A19, A22, A23, A26, A29, B1) —
+          неизменно выступает как этноним адресата [X] [3];
+        </li>
+        <li>
+          В паре со знаком 09 (1 вхождение: B17, рядом со Змееносцем) — обозначает созвездие Волопас;
+        </li>
+        <li>
+          В одиночной позиции перед действием, качеством или объектом (5 вхождений: A14, A20, B3, B11, B28) —
+          последовательно выступает как квантификатор/усилитель («обилие / множество / плотно»).
+        </li>
+      </ul>
+
+      <p>
+        Аналогичным образом знак 18 реализует геометрическое значение («угол») в 11 контекстах и омонимичное
+        сакральное значение («боги») один раз — в начальной титульной формуле поля A1 (13–01–18). Принципиально
+        важно, что столбец «Заявленный языковой механизм» в Таблице 2А не подаётся здесь как лингвистическое
+        доказательство: в жанре пререгистрации он служит строгим самоограничением автора, которое последующие
+        статьи по отдельным знакам обязаны защищать без изменения механизма задним числом.
+      </p>
+
+      <h3>2.2. Структурная разбивка (10×3) и пунктуация (/)</h3>
+
+      <p>
+        На самом глиняном артефакте текст обеих сторон записан по непрерывной спирали из 31 поля на стороне A
+        и 30 полей на стороне B [5–7]. Представление стороны A в виде триадной матрицы 10×3 — после выделения
+        геометрически аномального поля A13 (39–11, «три в дуге») — независимо обосновано в [2], где все семь
+        пар точных повторов на стороне A сохраняют идентичные столбцы по модулю 3. Сторона B, изначально
+        содержащая 30 полей, приведена в симметричной сетке 10×3 для сопоставимости, без утверждения о том,
+        что ключ A13 организует сторону B тождественным образом [2].
+      </p>
+
+      <p>
+        Прочерченный косой штрих (/), зафиксированный в конце ряда полей — включая короткий штрих в конце A24, —
+        выступает как синтаксический разделитель. Он отмечает завершение смыслового периода на границе триады
+        (A3, A12, A16, A19, A22, B3, B6, B18, B21, B24, B30) либо обособляет самостоятельную фразу внутри триады
+        (A1, A15, A21, A24, A27, B20, B26). Отсутствие штриха / в конце отдельных триад (например, A6, A9, B9,
+        B12, B15, B27) указывает на смысловое продолжение инструкции в следующей триаде; точки в предварительном
+        семантическом чтении расставлены для удобства чтения.
+      </p>
+
+      <h3>2.3. Детерминатив адресата (02–12) и удвоение знака (29–29)</h3>
+
+      <p>Два регулярных графических приёма требуют отдельного пояснения к Таблицам 3 и 4:</p>
+
+      <ul class="article-list">
+        <li>
+          <strong>Детерминатив адресата (02–12):</strong> Сочетание 02–12 («Народ [X]») в начале полей
+          функционирует как графический детерминатив адресата, указывающий, к кому обращено предписание [3].
+          Как и детерминативы в древних лого-силлабических системах, оно сохраняется в квадратных скобках для
+          точной сверки с оригиналом, однако при связном чтении может не произноситься (за исключением титульных
+          и определительных конструкций, где оно входит в состав словосочетания, например A1, A17, A23, A26, A29).
+        </li>
+        <li>
+          <strong>Удвоение знака (29–29 в A4):</strong> Одиночный знак 29 последовательно передаёт единственное
+          число или наречную форму «кодированный знак / код / кодированно / скрыто / скрыть» (A3, B13, B15,
+          B18–B21, B26, B29). Удвоение 29–29 в A4 (29–29–34) выражает множественное число — совокупность кодов
+          («Коды Крита»).
+        </li>
+      </ul>
+
+
+      <h2 id="sec-3">
+        <span class="section-no">3.</span>
+        Зафиксированный словарь знаков и фонетические составные блоки
+      </h2>
+
+      <p>
+        Нумерация знаков приведена по стандартной системе Эванса (01–45) [5, 9]. Графические знаки в Таблицах 2А
+        и 2Б даны в стандартной ориентации Unicode Consortium (блок U+101D0–U+101FF [9]), которая зеркальна по
+        горизонтали относительно физических оттисков на глиняном диске. Наряду со значениями отдельных знаков
+        (Таблица 2А) три устойчивые последовательности работают как неделимые фонетические составные блоки
+        (Таблица 2Б), в которых несколько знаков складываются в единое слово по звучанию, а не по сумме прямых
+        пиктографических значений. В Таблицах 3 и 4 термины из Таблицы 2Б выделены курсивом.
+      </p>
+
+      <p class="table-caption">Таблица 2А. Зафиксированный словарь знаков Фестского диска (знаки 01–45; Версия 1).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Знак</th>
+              <th>Традиционное обозначение (Эванс / Unicode)</th>
+              <th>Зафиксированное базовое значение</th>
+              <th>Заявленный языковой механизм</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="row-label">01</td><td class="glyph">&#x101D0;</td><td>Пешеход</td><td>Замена, изменение / заместитель, наместник</td><td>Метонимия</td></tr>
+            <tr><td class="row-label">02</td><td class="glyph">&#x101D1;</td><td>Голова с перьями</td><td>Этноним [X]; созвездие Волопас; обилие, множество</td><td>Символический образ + метонимия + фонетический ребус</td></tr>
+            <tr><td class="row-label">03</td><td class="glyph">&#x101D2;</td><td>Голова с отметиной</td><td>Фонетический компонент</td><td>Фонетический формант</td></tr>
+            <tr><td class="row-label">04</td><td class="glyph">&#x101D3;</td><td>Пленник</td><td>Пиши, запиши</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">05</td><td class="glyph">&#x101D4;</td><td>Ребёнок</td><td>Письмо, запись, чертёж</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">06</td><td class="glyph">&#x101D5;</td><td>Женщина</td><td>Закрепить, запечатать, совместить</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">07</td><td class="glyph">&#x101D6;</td><td>Шлем / купол</td><td>Полусфера, купол</td><td>Прямая пиктограмма</td></tr>
+            <tr><td class="row-label">08</td><td class="glyph">&#x101D7;</td><td>Ладонь / рукавица</td><td>Таблица, ячейки</td><td>Фонетический ребус (омонимия)</td></tr>
+            <tr><td class="row-label">09</td><td class="glyph">&#x101D8;</td><td>Тиара</td><td>Созвездие Змееносец</td><td>Символический / астрономический образ</td></tr>
+            <tr><td class="row-label">10</td><td class="glyph">&#x101D9;</td><td>Стрела</td><td>Фонетический / словообразовательный компонент</td><td>Служебный / фонетический формант</td></tr>
+            <tr><td class="row-label">11</td><td class="glyph">&#x101DA;</td><td>Лук</td><td>Дуга, арка</td><td>Полисемия / созвучие</td></tr>
+            <tr><td class="row-label">12</td><td class="glyph">&#x101DB;</td><td>Щит / круг с точками</td><td>Скопление, совокупность (народ, страна, мир, созвездие)</td><td>Символический / астрономический образ</td></tr>
+            <tr><td class="row-label">13</td><td class="glyph">&#x101DC;</td><td>Кипарис / камень</td><td>Верховный, главный, высший</td><td>Символический образ / перенос</td></tr>
+            <tr><td class="row-label">14</td><td class="glyph">&#x101DD;</td><td>Колодки / замок</td><td>Звезда Кохаб (β Малой Медведицы)</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">15</td><td class="glyph">&#x101DE;</td><td>Секира</td><td>Указать, показать</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">16</td><td class="glyph">&#x101DF;</td><td>Отвес</td><td>Решить, вычислить</td><td>Метонимия</td></tr>
+            <tr><td class="row-label">17</td><td class="glyph">&#x101E0;</td><td>Нож / крышка</td><td>Ожидаемый, ожидаемо</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">18</td><td class="glyph">&#x101E1;</td><td>Угол</td><td>Угол, наклон; бог / боги</td><td>Прямая пиктограмма + фонетический ребус (омонимия)</td></tr>
+            <tr><td class="row-label">19</td><td class="glyph">&#x101E2;</td><td>Трафарет</td><td>Кривой, искривление, искажение</td><td>Прямая пиктограмма + смысловой перенос</td></tr>
+            <tr><td class="row-label">20</td><td class="glyph">&#x101E3;</td><td>Кувшин / раковина</td><td>Созвездие Большая Медведица</td><td>Астрономический образ + фонетический ребус</td></tr>
+            <tr><td class="row-label">21</td><td class="glyph">&#x101E4;</td><td>Гребень</td><td>Центр</td><td>Фонетический ребус</td></tr>
+            <tr><td class="row-label">22</td><td class="glyph">&#x101E5;</td><td>Корень / циркуль</td><td>Циркуль; снова, повторно</td><td>Прямая пиктограмма + фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">23</td><td class="glyph">&#x101E6;</td><td>Колонна / рейка</td><td>Мера, размер, измерять; канон</td><td>Метонимия</td></tr>
+            <tr><td class="row-label">24</td><td class="glyph">&#x101E7;</td><td>Дом / святилище</td><td>Звезда, светило</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">25</td><td class="glyph">&#x101E8;</td><td>Корабль</td><td>Фонетический / грамматический компонент</td><td>Служебный / фонетический формант</td></tr>
+            <tr><td class="row-label">26</td><td class="glyph">&#x101E9;</td><td>Рог</td><td>Изогнутый, искривлённое</td><td>Прямая пиктограмма + фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">27</td><td class="glyph">&#x101EA;</td><td>Шкура</td><td>Разработать, определить, вычертить / разработчик</td><td>Метонимия</td></tr>
+            <tr><td class="row-label">28</td><td class="glyph">&#x101EB;</td><td>Копыто / нога быка</td><td>Астеризм Большой Ковш</td><td>Астрономический / символический образ</td></tr>
+            <tr><td class="row-label">29</td><td class="glyph">&#x101EC;</td><td>Кошка</td><td>Кодированный знак, код, скрыто / кодированно, скрыть</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">30</td><td class="glyph">&#x101ED;</td><td>Баран</td><td>Один (1)</td><td>Символический образ (число)</td></tr>
+            <tr><td class="row-label">31</td><td class="glyph">&#x101EE;</td><td>Сокол</td><td>Путь, траектория / выпрямить, исправить</td><td>Метонимия + омонимия</td></tr>
+            <tr><td class="row-label">32</td><td class="glyph">&#x101EF;</td><td>Голубь</td><td>Небесный полюс</td><td>Метонимия / символический образ</td></tr>
+            <tr><td class="row-label">33</td><td class="glyph">&#x101F0;</td><td>Рыба / тунец</td><td>Считать, рассчитать, число</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">34</td><td class="glyph">&#x101F1;</td><td>Пчела</td><td>Крит</td><td>Фонетический ребус (омонимия)</td></tr>
+            <tr><td class="row-label">35</td><td class="glyph">&#x101F2;</td><td>Ветвь</td><td>Результативный формант / нанести</td><td>Фонетический ребус + служебный формант</td></tr>
+            <tr><td class="row-label">36</td><td class="glyph">&#x101F3;</td><td>Лоза</td><td>Быть, стать, образовать</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">37</td><td class="glyph">&#x101F4;</td><td>Папирус</td><td>Плести / Север</td><td>Метонимия + фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">38</td><td class="glyph">&#x101F5;</td><td>Розетка</td><td>Словообразовательный суффикс принадлежности</td><td>Служебный / фонетический формант</td></tr>
+            <tr><td class="row-label">39</td><td class="glyph">&#x101F6;</td><td>Крокус</td><td>Три (3)</td><td>Прямая пиктограмма (число)</td></tr>
+            <tr><td class="row-label">40</td><td class="glyph">&#x101F7;</td><td>Сумка</td><td>Карта / читать</td><td>Фонетический ребус (созвучие пары слов)</td></tr>
+            <tr><td class="row-label">41</td><td class="glyph">&#x101F8;</td><td>Флейта / кость</td><td>Ось</td><td>Прямая пиктограмма + фонетический ребус (омонимия)</td></tr>
+            <tr><td class="row-label">42</td><td class="glyph">&#x101F9;</td><td>Гусеница / клешня</td><td>Игла циркуля / звезда Акубенс</td><td>Прямая пиктограмма + астрономический образ</td></tr>
+            <tr><td class="row-label">43</td><td class="glyph">&#x101FA;</td><td>Сито / треугольник</td><td>Точка отсчёта</td><td>Фонетический ребус (созвучие)</td></tr>
+            <tr><td class="row-label">44</td><td class="glyph">&#x101FB;</td><td>Топорик / осколок</td><td>Фрагмент, разделить на части</td><td>Прямая пиктограмма + метонимия</td></tr>
+            <tr><td class="row-label">45</td><td class="glyph">&#x101FC;</td><td>Волна</td><td>Линия / нанести, покрыть, присоединить</td><td>Прямая пиктограмма + фонетический ребус (созвучие)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-note">
+        <strong>Примечания к Таблице 2А:</strong> (1) Глифы приведены в стандартной ориентации Unicode Consortium
+        (U+101D0–U+101FF [9]), зеркальной по горизонтали относительно оригинальных оттисков на глиняном артефакте.
+        (2) Столбец <em>Заявленный языковой механизм</em> фиксирует обязательную операциональную категорию,
+        которую последующие статьи по отдельным знакам должны обосновать без пересмотра задним числом.
+      </p>
+
+      <p class="table-caption">Таблица 2Б. Фонетические составные блоки (в Таблицах 3–4 выделены курсивом).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Знаки и комбинация</th>
+              <th>Поля</th>
+              <th>Значение целиком</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center"><span class="glyph-seq">&#x101D9; &#x101D2; &#x101F5;</span>10–03–38</td>
+              <td class="center">A28, A31</td>
+              <td>Открытие</td>
+            </tr>
+            <tr>
+              <td class="center"><span class="glyph-seq">&#x101E8; &#x101D9; &#x101E6; &#x101E1;</span>25–10–23–18</td>
+              <td class="center">A14, A20</td>
+              <td>Прибор для измерения малых углов (23–18 = мера + угол)</td>
+            </tr>
+            <tr>
+              <td class="center"><span class="glyph-seq">&#x101E8; &#x101F5;</span>25–38</td>
+              <td class="center">B12</td>
+              <td>День начала года</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+
+      <h2 id="sec-4">
+        <span class="section-no">4.</span>
+        Предварительное семантическое чтение стороны A (триадная матрица 10×3)
+      </h2>
+
+      <p>
+        Поле A13 (39–11) выделено как структурный ключ «три в дуге» [2] и исключено из последовательного чтения.
+        Повреждённые знаки в A8 обозначены <code>??</code> / [ПОВРЕЖДЕНИЕ] без гипотетического восстановления.
+      </p>
+
+      <p class="table-caption">Таблица 3. Предварительное семантическое чтение стороны A (строки 1–10; поля A1–A12, A14–A31).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Стр.</th>
+              <th>Поля и последовательности</th>
+              <th>Предварительное семантическое чтение (сторона A)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="row-label">1</td>
+              <td class="seq-col">A1 02–12–13–01–18/<br>A2 24–40–12<br>A3 29–45–07/</td>
+              <td class="reading-col">Верховному наместнику богов народа [X]*. Карту звёздных скоплений кодированно (скрыто) нанеси на полусферу.</td>
+            </tr>
+            <tr>
+              <td class="row-label">2</td>
+              <td class="seq-col">A4 29–29–34<br>A5 02–12–04–40–33<br>A6 27–45–07–12</td>
+              <td class="reading-col">Кодами Крита†, [Народ [X]*], запиши, прочти, рассчитай, разработай линии полусферической карты созвездий.</td>
+            </tr>
+            <tr>
+              <td class="row-label">3</td>
+              <td class="seq-col">A7 27–44–08<br>A8 02–12–06–18–??<br>A9 31–26–35</td>
+              <td class="reading-col">Разработай таблицу, разделив её на ячейки, [Народ [X]], закрепи угол (смысл. определись с углом) [ПОВРЕЖДЕНИЕ] искривления траектории.</td>
+            </tr>
+            <tr>
+              <td class="row-label">4</td>
+              <td class="seq-col">A10 02–12–41–19–35<br>A11 01–41–40–07<br>A12 02–12–32–23–38/</td>
+              <td class="reading-col">[Народ [X]], ось искривлена — изменив ось на полусферической карте, [Народ [X]], измерь полюс.</td>
+            </tr>
+            <tr>
+              <td class="row-label">5</td>
+              <td class="seq-col">A14 02–27–25–10–23–18<br>A15 28–01/<br>A16 02–12–31–26/</td>
+              <td class="reading-col">Разработай множество <em>приборов для измерения малых углов</em> и замени Большой Ковш. [Народ [X]], выпрями искривлённое.</td>
+            </tr>
+            <tr>
+              <td class="row-label">6</td>
+              <td class="seq-col">A17 02–12–27–27–35–37–21<br>A18 33–23<br>A19 02–12–31–26/</td>
+              <td class="reading-col">Разработчик народа [X], разработай Центр Севера, рассчитай размер и, [Народ [X]], выпрями искривлённое.</td>
+            </tr>
+            <tr>
+              <td class="row-label">7</td>
+              <td class="seq-col">A20 02–27–25–10–23–18<br>A21 28–01/<br>A22 02–12–31–26/</td>
+              <td class="reading-col">Разработай множество <em>приборов для измерения малых углов</em> и замени Большой Ковш. [Народ [X]], выпрями искривлённое.</td>
+            </tr>
+            <tr>
+              <td class="row-label">8</td>
+              <td class="seq-col">A23 02–12–27–14–32–18–27<br>A24 06–18–17–19/<br>A25 31–26–12</td>
+              <td class="reading-col">Разработчик народа [X], рассчитай угол между Кохабом и полюсом — закреплённый угол ожидаемо искривлён. Исправь кривизну.</td>
+            </tr>
+            <tr>
+              <td class="row-label">9</td>
+              <td class="seq-col">A26 02–12–13–01<br>A27 23–19–35/<br>A28 10–03–38</td>
+              <td class="reading-col">Верховный наместник народа [X], измерь искривление. <em>Открытие</em>.</td>
+            </tr>
+            <tr>
+              <td class="row-label">10</td>
+              <td class="seq-col">A29 02–12–27–27–35–37–21<br>A30 13–01<br>A31 10–03–38</td>
+              <td class="reading-col">Разработчик народа [X], разработай Центр Севера — главное изменение <em>открытия</em>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-note">
+        <strong>Примечания к Таблице 3.</strong> * Сочетание 02–12 («Народ [X]») выступает как графический детерминатив
+        адресата (раздел 2.3) и заключено в квадратные скобки вне титульных формул. † Удвоение 29–29 в A4 передаёт
+        множественное число («Коды Крита») в отличие от одиночного 29 («кодированно / код / скрыто») в остальных полях.
+      </p>
+
+
+      <h2 id="sec-5">
+        <span class="section-no">5.</span>
+        Предварительное семантическое чтение стороны B (сетка 10×3)
+      </h2>
+
+      <p>
+        Сторона B изначально состоит из 30 полей и представлена в симметричной сетке 10×3 (строки 1–10; поля B1–B30).
+      </p>
+
+      <p class="table-caption">Таблица 4. Предварительное семантическое чтение стороны B (строки 1–10; поля B1–B30).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Стр.</th>
+              <th>Поля и последовательности</th>
+              <th>Предварительное семантическое чтение (сторона B)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="row-label">1</td>
+              <td class="seq-col">B1 02–12–22–40–07<br>B2 27–45–07–35<br>B3 02–37–23–05/</td>
+              <td class="reading-col">[Народ [X]], повторно построй циркулем карту на полусфере, разработай линии и нанеси на полусферу плотно (богато) сплетённую, соразмерную запись.</td>
+            </tr>
+            <tr>
+              <td class="row-label">2</td>
+              <td class="seq-col">B4 22–25–27<br>B5 33–24–20–12<br>B6 16–23–18–43/</td>
+              <td class="reading-col">Циркулем отработай (вычерти), сосчитай звёзды созвездия Большой Медведицы и вычисли величину угла от точки отсчёта.</td>
+            </tr>
+            <tr>
+              <td class="row-label">3</td>
+              <td class="seq-col">B7 13–01–39–33<br>B8 15–07–13–01–18<br>B9 22–37–42–25</td>
+              <td class="reading-col">Верховный наместник, трижды пересчитай, укажи на полусфере главное смещение угла и вновь сплети иглой циркуля.</td>
+            </tr>
+            <tr>
+              <td class="row-label">4</td>
+              <td class="seq-col">B10 07–24–40–35<br>B11 02–26–36–40<br>B12 27–25–38–01</td>
+              <td class="reading-col">Нанеси звёздную карту на полусферу — сильно (обильно) изогнутое стало картой — и разработай подвижный <em>день начала года</em>.</td>
+            </tr>
+            <tr>
+              <td class="row-label">5</td>
+              <td class="seq-col">B13 29–24–24–20–35<br>B14 16–14–18<br>B15 29–33–01</td>
+              <td class="reading-col">По коду двух звёзд Большой Медведицы вычисли угол Кохаба и замени скрытый порядковый номер.</td>
+            </tr>
+            <tr>
+              <td class="row-label">6</td>
+              <td class="seq-col">B16 06–35–32–39–33<br>B17 02–09–27–01<br>B18 29–36–07–08/</td>
+              <td class="reading-col">Закреплённый полюс трижды пересчитай, разработай (вычерти) изменчивость Волопаса и Змееносца — пусть кодированный знак (код) образует полусферическую таблицу.</td>
+            </tr>
+            <tr>
+              <td class="row-label">7</td>
+              <td class="seq-col">B19 29–08–13<br>B20 29–45–07/<br>B21 22–29–36–07–08/</td>
+              <td class="reading-col">Кодированный знак (код) таблицы — главный: кодированно (скрыто) нанеси на полусферу. Повторяемый код пусть образует полусферическую таблицу.</td>
+            </tr>
+            <tr>
+              <td class="row-label">8</td>
+              <td class="seq-col">B22 27–34–23–25<br>B23 07–18–35<br>B24 07–45–07/</td>
+              <td class="reading-col">Разработай по канонам Крита, наклони полусферу (придай полусфере угол) и присоедини (наложи) полусферу к полусфере.</td>
+            </tr>
+            <tr>
+              <td class="row-label">9</td>
+              <td class="seq-col">B25 07–23–18–24<br>B26 22–29–36–07–08/<br>B27 09–30–39–18–07</td>
+              <td class="reading-col">На полусфере измерь угол звезды — повторяемый код пусть образует полусферическую таблицу. Змееносец — тринадцатый угол полусферы.</td>
+            </tr>
+            <tr>
+              <td class="row-label">10</td>
+              <td class="seq-col">B28 02–06–35–23–07<br>B29 29–34–23–25<br>B30 45–07/</td>
+              <td class="reading-col">Обильно (плотно) закреплённые измерения на полусфере скрой по канонам Крита и нанеси на полусферу.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+
+      <h2 id="sec-6">
+        <span class="section-no">6.</span>
+        Терминология, хронологические аномалии и границы выводов
+      </h2>
+
+      <p>
+        Отдельные чтения, вытекающие из данного словаря — в частности, позиционная десятичная запись числа 13
+        (30–39 в B27, сочетающая 30 = 1 и 39 = 3), упоминания угломерных приспособлений (A14, A20) и
+        полусферическая звёздная разметка, — выходят за рамки традиционной хронологии истории математики и
+        астрономии. В настоящем базовом препринте эти выходы прямо маркируются как спекулятивные следствия
+        знаковой системы, а не установленные исторические факты; их историко-математическая и археоастрономическая
+        оценка выходит за пределы данной публикации и составляет предмет отдельных исследований.
+      </p>
+
+      <p>
+        Настоящий препринт не является заявкой на доказанную дешифровку и не представляет собой рецензируемое
+        лингвистическое доказательство. Поскольку язык оригинала и фонетические значения на данном этапе намеренно
+        не раскрываются, проверяемое утверждение Версии 1 строго ограничено: единый зафиксированный словарь из
+        45 знаков и трёх фонетических блоков порождает связное технико-астрономическое семантическое чтение по
+        всем 60 текстовым полям обеих сторон диска.
+      </p>
+
+
+      <h2 id="sec-7">
+        <span class="section-no">7.</span>
+        Критерии фальсификации, версионирование и датасеты
+      </h2>
+
+      <p>
+        Предварительная публикация полного словаря и сплошного семантического чтения служит строгой процедурой
+        пререгистрации. Версия 1 данной базы фальсифицируема по следующим конкретным операциональным критериям:
+      </p>
+
+      <ul class="article-list">
+        <li>
+          <strong>Устойчивость отдельных знаков:</strong> Если в любой последующей статье по отдельному знаку
+          потребуется изменить его зафиксированное базовое значение или заявленный языковой механизм из Таблицы 2А
+          без нового независимого эпиграфического основания, Версия 1 базы считается опровергнутой для данного знака
+          и подлежит формальному пересмотру.
+        </li>
+        <li>
+          <strong>Позиционное правило для знака 02:</strong> Если хотя бы одно из 19 вхождений знака 02 нарушает
+          позиционное правило (02–12 = этноним [X]; 02–09 = Волопас; одиночный 02 = обилие/множество), позиционное
+          ограничение отвергается.
+        </li>
+        <li>
+          <strong>Правило удвоения для знака 29:</strong> Если разграничение одиночного 29 (единственное число /
+          наречная форма) и удвоенного 29–29 в A4 (множественное число) не выдерживается по всем 11 вхождениям,
+          правило удвоения отвергается.
+        </li>
+        <li>
+          <strong>Независимая проверка B27 (30–39):</strong> До тех пор пока позиционное чтение «13» в B27 не
+          получит независимого историко-математического и эпиграфического обоснования в отдельной работе, гипотеза
+          позиционной десятичной записи на диске не считается доказанной.
+        </li>
+      </ul>
+
+      <p>
+        <strong>Версионирование и доступность данных.</strong> Настоящий документ является Версией 1 (v1)
+        зафиксированной базы. Любые дальнейшие изменения будут публиковаться исключительно как новая
+        версионированная запись на Zenodo под тем же Concept DOI с явным журналом изменений (changelog).
+        К публикации под лицензией CC BY 4.0 прилагаются два машиночитаемых CSV-датасета:
+        <code>phaistos_disc_v1_sign_inventory.csv</code> (все 45 знаков, коды Unicode, обозначения,
+        зафиксированные значения, механизмы и конкорданс полей) и
+        <code>phaistos_disc_v1_fields_corpus.csv</code> (все 61 поле включая A13, координаты матрицы,
+        последовательности знаков, маркеры косого штриха /, статус повреждений, статус детерминатива 02–12,
+        фонетические блоки и двуязычное предварительное чтение).
+      </p>
+
+    </article>
+
+
+    <section class="references" id="sec-8">
+
+      <h2>Список литературы</h2>
+
+      <ol class="references-list">
+        <li>
+          [1] Revazyan, Arman.
+          “Weaving the Beginning: A Textile Model for the Five-Dot Opening Marker on the Phaistos Disc.”
+          Zenodo, September 2026.
+          <a href="https://doi.org/10.5281/zenodo.22236687" target="_blank" rel="noopener">
+            https://doi.org/10.5281/zenodo.22236687
+          </a>.
+        </li>
+
+        <li>
+          [2] Revazyan, Arman.
+          “Key in the Spiral: Field A13 and the Triadic Structure of Side A of the Phaistos Disc.”
+          Zenodo, September 2026.
+          <a href="https://doi.org/10.5281/zenodo.22653475" target="_blank" rel="noopener">
+            https://doi.org/10.5281/zenodo.22653475
+          </a>.
+        </li>
+
+        <li>
+          [3] Revazyan, Arman.
+          “The Architecture of Writing: The Formulaic Structure of the Phaistos Disc and the Mesopotamian Scribal Tradition.”
+          Zenodo, September 2026.
+          <a href="https://doi.org/10.5281/zenodo.22673417" target="_blank" rel="noopener">
+            https://doi.org/10.5281/zenodo.22673417
+          </a>.
+        </li>
+
+        <li>
+          [4] Revazyan, Arman.
+          “The ‘Crested Head’ Sign of the Phaistos Disc: Overlooked Data from the Armenian Highlands.”
+          Zenodo, October 2025.
+          <a href="https://doi.org/10.5281/zenodo.17429502" target="_blank" rel="noopener">
+            https://doi.org/10.5281/zenodo.17429502
+          </a>.
+        </li>
+
+        <li>
+          [5] Evans, Arthur J.
+          <em>Scripta Minoa: The Written Documents of Minoan Crete with Special Reference to the Archives of Knossos, Vol. I.</em>
+          Oxford: Clarendon Press, 1909.
+        </li>
+
+        <li>
+          [6] Pernier, Luigi.
+          “Il Disco di Phaestos con caratteri pittografici (Tav. IX–XIII).”
+          <em>Ausonia</em> 3 (1909): 255–302.
+        </li>
+
+        <li>
+          [7] Reczko, Wolfgang.
+          “Analyzing and Dating the Structure of the Phaistos Disk.”
+          <em>Archaeological and Anthropological Sciences</em> 1 (2009): 241–245.
+          <a href="https://doi.org/10.1007/s12520-009-0015-2" target="_blank" rel="noopener">
+            https://doi.org/10.1007/s12520-009-0015-2
+          </a>.
+        </li>
+
+        <li>
+          [8] Reczko, Wolfgang.
+          “Erratum to: Analyzing and Dating the Structure of the Phaistos Disk.”
+          <em>Archaeological and Anthropological Sciences</em> 1 (2009): 247.
+          <a href="https://doi.org/10.1007/s12520-009-0020-5" target="_blank" rel="noopener">
+            https://doi.org/10.1007/s12520-009-0020-5
+          </a>.
+        </li>
+
+        <li>
+          [9] Unicode Consortium.
+          “Phaistos Disc, U+101D0–U+101FF.”
+          <a href="https://www.unicode.org/charts/PDF/U101D0.pdf" target="_blank" rel="noopener">
+            https://www.unicode.org/charts/PDF/U101D0.pdf
+          </a>.
+        </li>
+      </ol>
+
+    </section>
+
+
+    <section class="materials">
+
+      <h2>Материалы</h2>
+
+      <p>
+        Русская веб-версия соответствует исследованию, опубликованному на английском языке как Version v1
+        вместе с машиночитаемыми CSV-датасетами на Zenodo.
+      </p>
+
+      <div class="materials-actions">
+
+        <a class="button primary"
+           href="https://doi.org/10.5281/zenodo.25155218"
+           target="_blank"
+           rel="noopener">
+          Оригинальная публикация и датасеты — Zenodo
+        </a>
+
+        <a class="button secondary"
+           href="from-structure-to-meaning-ru.pdf"
+           target="_blank"
+           rel="noopener">
+          Скачать русскую версию — PDF
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025–2026 Archetypal Linguistics Lab (ALL) · Directed by Arman Revazyan
+  </footer>
+
+</body>
+</html>
