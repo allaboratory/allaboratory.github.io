@@ -152,7 +152,7 @@
     }
 
     .front-matter {
-      padding: 42px 68px 28px;
+      padding: 42px 68px 20px;
     }
 
     .abstract-box {
@@ -196,8 +196,126 @@
       text-align: justify;
     }
 
+    .toc {
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid #e7e4de;
+    }
+
+    .toc h2 {
+      border: 0;
+      margin: 0 0 16px;
+      padding: 0;
+      font-size: 22px;
+    }
+
+    .toc ol {
+      columns: 2;
+      column-gap: 42px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .toc li {
+      break-inside: avoid;
+      margin: 0 0 9px;
+    }
+
+    .toc a {
+      text-decoration: none;
+    }
+
+    .article-body {
+      padding: 18px 68px 54px;
+    }
+
+    .article-body p {
+      margin: 0 0 1.05em;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .article-body h2 {
+      margin: 2.25em 0 .8em;
+      padding-top: 18px;
+      border-top: 1px solid #ebe8e2;
+      font-size: 26px;
+      line-height: 1.35;
+      color: #171717;
+    }
+
+    .article-body h2 span.section-no {
+      color: #777169;
+      font-weight: 400;
+    }
+
+    .article-list {
+      margin: .5em 0 1.25em;
+      padding-left: 1.35em;
+    }
+
+    .article-list li {
+      margin: .45em 0;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    blockquote {
+      margin: 18px 24px;
+      padding: 14px 20px;
+      border-left: 3px solid #bbb3a6;
+      background: #faf9f6;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #2c2a27;
+    }
+
+    code {
+      font-family: "Courier New", monospace;
+      font-size: 0.88em;
+      background: #f3f1ed;
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    .rights-box {
+      margin-top: 28px;
+      padding: 16px 20px;
+      background: #faf9f6;
+      border-left: 4px solid #8a8378;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #4a4640;
+    }
+
+    .references {
+      padding: 0 68px 54px;
+    }
+
+    .references h2 {
+      margin: 0 0 22px;
+      padding-top: 32px;
+      border-top: 2px solid #34312d;
+      font-size: 28px;
+    }
+
+    .references-list {
+      margin: 0;
+      padding: 0 0 0 22px;
+    }
+
+    .references-list li {
+      margin: 0 0 12px;
+      font-size: 15px;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
     .materials {
-      margin: 12px 68px 54px;
+      margin: 0 68px 54px;
       padding: 28px 30px 30px;
       border: 1px solid #ddd8d0;
       background: #faf9f6;
@@ -269,7 +387,9 @@
       }
 
       .article-header,
-      .front-matter {
+      .front-matter,
+      .article-body,
+      .references {
         padding-left: 24px;
         padding-right: 24px;
       }
@@ -282,170 +402,4 @@
 
       .article-header {
         padding-top: 38px;
-      }
 
-      .materials-actions {
-        flex-direction: column;
-      }
-
-      .button {
-        text-align: center;
-      }
-    }
-
-    @media print {
-      body {
-        background: #fff;
-      }
-
-      .site-header,
-      .materials,
-      footer {
-        display: none !important;
-      }
-
-      main {
-        width: 100%;
-        margin: 0;
-        border: 0;
-        box-shadow: none;
-      }
-
-      .article-header,
-      .front-matter {
-        padding-left: 0;
-        padding-right: 0;
-      }
-
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
-  <header class="site-header">
-    <div class="site-header-inner">
-      <a class="back" href="/ru/phaistos-disc/" aria-label="Назад к разделу Фестский диск">‹</a>
-      <a class="lab-name" href="/ru/">Archetypal Linguistics Lab (ALL)</a>
-    </div>
-  </header>
-
-  <main>
-
-    <header class="article-header">
-
-      <p class="kicker">СЕРИЯ РАЗБОРОВ ОТДЕЛЬНЫХ ЗНАКОВ</p>
-
-      <h1>От раковины <em>Dolium</em> к Гелике: иконографическая и лексическая мотивировка знака 20 Фестского диска</h1>
-
-      <p class="author">Арман Ревазян</p>
-
-      <p class="affiliation">
-        Archetypal Linguistics Lab (ALL) — Независимая исследовательская инициатива ·
-        ORCID: <a href="https://orcid.org/0009-0003-4015-9059" target="_blank" rel="noopener">0009-0003-4015-9059</a>
-      </p>
-
-      <div class="publication-meta">
-        <div><strong>Статус:</strong> Препринт (Версия 1 · Русская контрольная редакция) · Декабрь 2026 · Лицензия: CC BY 4.0</div>
-
-        <div>
-          <strong>Английская публикация:</strong>
-          <em>From the Dolium Shell to Helike: Iconographic and Lexical Motivation of Sign 20 on the Phaistos Disc</em>, Version v1
-        </div>
-
-        <div>
-          <strong>Version DOI:</strong>
-          <a href="https://doi.org/10.5281/zenodo.25380533" target="_blank" rel="noopener">
-            10.5281/zenodo.25380533
-          </a>
-        </div>
-      </div>
-
-    </header>
-
-    <section class="front-matter">
-
-      <div class="abstract-box">
-        <h2>Аннотация</h2>
-
-        <p>
-          В статье разбирается, как графический образ знака 20 Фестского диска может быть связан
-          с созвездием Большой Медведицы. Анализ ограничен самим знаком и внешними источниками —
-          без привлечения контекста надписи и значений соседних графем. Предлагаемая гипотеза
-          соотносит спиральную раковину <em>Dolium</em> с Большой Медведицей через древнегреческую
-          полисемию <em>ἑλίκη</em> и критскую традицию, без буквального изображения животного.
-        </p>
-      </div>
-
-      <p class="keywords">
-        <strong>Ключевые слова:</strong>
-        Фестский диск; знак 20; <em>Dolium</em>; Гелика; <em>ἑλίκη</em>;
-        Большая Медведица; Арат; Агия-Триада; минойский Крит; полисемия.
-      </p>
-
-      <details>
-        <summary>English abstract</summary>
-
-        <p>
-          <strong>FROM THE DOLIUM SHELL TO HELIKE: ICONOGRAPHIC AND LEXICAL MOTIVATION OF SIGN 20 ON THE PHAISTOS DISC</strong>
-        </p>
-
-        <p>
-          This paper examines how the graphic form of Sign 20 on the Phaistos Disc may motivate
-          an identification with the constellation Ursa Major. The analysis is restricted to the sign
-          itself and external evidence, without appealing to the surrounding inscription or proposed
-          values of adjacent graphemes. The argument links the spiral <em>Dolium</em> shell to Ursa Major
-          through the Ancient Greek polysemy of <em>ἑλίκη</em> and the Cretan stellar tradition,
-          offering a way to encode the constellation without depicting a bear.
-        </p>
-
-        <p>
-          <strong>Keywords:</strong>
-          Phaistos Disc; Sign 20; <em>Dolium</em>; Helike; <em>ἑλίκη</em>;
-          Ursa Major; Aratus; Hagia Triada; Minoan Crete; polysemy.
-        </p>
-      </details>
-
-    </section>
-
-    <section class="materials">
-
-      <h2>Материалы</h2>
-
-      <p>
-        Полный текст русской версии со всеми иллюстрациями, греческими цитатами и списком источников
-        доступен в PDF. Английская публикация размещена на Zenodo как Version v1.
-      </p>
-
-      <div class="materials-actions">
-
-        <a class="button primary"
-           href="sign-20-helice-ru.pdf"
-           target="_blank"
-           rel="noopener">
-          Скачать русскую версию — PDF
-        </a>
-
-        <a class="button secondary"
-           href="https://doi.org/10.5281/zenodo.25380533"
-           target="_blank"
-           rel="noopener">
-          Оригинальная публикация — Zenodo
-        </a>
-
-      </div>
-
-    </section>
-
-  </main>
-
-  <footer>
-    © 2025–2026 Archetypal Linguistics Lab (ALL) · Directed by Arman Revazyan
-  </footer>
-
-</body>
-</html>
