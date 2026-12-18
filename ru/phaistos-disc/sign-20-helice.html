@@ -281,6 +281,58 @@
       border-radius: 3px;
     }
 
+    figure.article-fig {
+      margin: 26px auto;
+      padding: 16px 18px;
+      border: 1px solid #e0ddd7;
+      background: #faf9f6;
+      text-align: center;
+    }
+
+    .fig1-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .fig-panel {
+      text-align: center;
+    }
+
+    .fig-panel img {
+      height: 220px;
+      width: auto;
+      border: 1px solid #d5d0c8;
+      background: #fff;
+      display: block;
+      margin: 0 auto 6px;
+    }
+
+    .fig-panel span {
+      font-size: 14px;
+      font-weight: 700;
+      color: #3a3733;
+    }
+
+    figure.article-fig img.mosso {
+      max-width: 100%;
+      height: auto;
+      max-height: 460px;
+      border: 1px solid #d5d0c8;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    figure.article-fig figcaption {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #4f4b45;
+      text-align: justify;
+    }
+
     .rights-box {
       margin-top: 28px;
       padding: 16px 20px;
@@ -605,8 +657,7 @@
         в стандарте Unicode ему соответствует код <code>U+101E3</code> (<code>PHAISTOS DISC SIGN DOLIUM</code>).
         При обращении к таблицам отдельных знаков необходимо учитывать техническую особенность: векторные
         изображения на основе символов Unicode 5.1 зеркально отражены по горизонтали относительно реальных
-        оттисков на глине и могут содержать мелкие упрощения (иллюстрации приведены в
-        <a href="sign-20-helice-ru.pdf" target="_blank" rel="noopener">PDF-версии</a>, рис. 1а и 1б).
+        оттисков на глине и могут содержать мелкие упрощения (рис. 1а и 1б).
       </p>
 
       <p>
@@ -620,6 +671,26 @@
         На поверхности памятника знак 20 относится к числу редких: он встречается всего <strong>два раза</strong>
         и исключительно на <strong>стороне B</strong>, в полях <strong>B5</strong> и <strong>B13</strong>.
       </p>
+
+      <figure class="article-fig">
+        <div class="fig1-row">
+          <div class="fig-panel">
+            <img src="fig1a_b13.jpg" alt="Оттиск знака 20 в поле B13 Фестского диска">
+            <span>а</span>
+          </div>
+          <div class="fig-panel">
+            <img src="fig1b_glyph20.png" alt="Векторная прорисовка Phaistos glyph 20.svg">
+            <span>б</span>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Рис. 1.</strong> Знак 20 Фестского диска (<em>Dolium</em>, <code>U+101E3</code>):
+          <strong>а</strong> — увеличенный фрагмент фотографии стороны B диска, поле <strong>B13</strong>
+          (источник: Wikimedia Commons, файл <em>Crete -Phaistos disk - side B.JPG</em>, автор: PRA, 2009, лицензия CC BY 1.0);
+          <strong>б</strong> — векторная прорисовка <em>Phaistos glyph 20.svg</em> на основе шрифта Unicode, зеркально отражённая по горизонтали относительно оттиска <strong>а</strong>
+          (источник: Wikimedia Commons, автор: Ch1902, 24.04.2008, общественное достояние).
+        </figcaption>
+      </figure>
 
 
       <h2 id="sec-2">
@@ -780,13 +851,22 @@
         <strong>липарита</strong> высотой 22 см [12]; в современной электронной карточке Археологического
         музея Ираклиона инв. № Λ360 также обобщённо озаглавлен как <em>Obsidian triton vessel</em>
         высотой 29 см (обсидиан с острова Яли) [9]. Тем не менее на самих фотографиях, опубликованных
-        Моссо (1912, fig. 181 A, B; воспроизведено в <a href="sign-20-helice-ru.pdf" target="_blank" rel="noopener">PDF-версии</a>, рис. 2),
-        отчётливо виден не вытянутый веретенообразный тритон (<em>Charonia</em>), а вздутый асимметричный
-        корпус с коротким коническим завитком, широким устьем с утолщённым наружным краем и густыми
-        параллельными поперечными рёбрами, опоясывающими раковину [12]. По общему силуэту и характеру
-        ребристости этот артефакт исключительно близок к раковине типа <em>Dolium</em> и к знаку 20
-        Фестского диска.
+        Моссо (1912, fig. 181 A, B; рис. 2), отчётливо виден не вытянутый веретенообразный тритон
+        (<em>Charonia</em>), а вздутый асимметричный корпус с коротким коническим завитком, широким устьем
+        с утолщённым наружным краем и густыми параллельными поперечными рёбрами, опоясывающими раковину [12].
+        По общему силуэту и характеру ребристости этот артефакт исключительно близок к раковине типа
+        <em>Dolium</em> и к знаку 20 Фестского диска.
       </p>
+
+      <figure class="article-fig">
+        <img class="mosso" src="fig2_mosso181.png" alt="Каменный ритуальный сосуд из Агия-Триады, Mosso 1912, fig. 181 A, B">
+        <figcaption>
+          <strong>Рис. 2.</strong> Каменный ритуальный сосуд в форме морской раковины из минойской виллы Агия-Триада
+          (Археологический музей Ираклиона, инв. № Λ360), воспроизведённый по изданию:
+          <em>Mosso, A. Le origini della civiltà mediterranea. Milano, 1912, p. 287, fig. 181 A, B</em> (общественное достояние).
+          Ракурсы <strong>A</strong> и <strong>B</strong> показывают вздутый корпус, короткий завиток, утолщённый край устья и густую параллельную поперечную ребристость.
+        </figcaption>
+      </figure>
 
       <p>
         Помимо сосуда из Агия-Триады, в минойской культуре засвидетельствовано сакральное употребление
@@ -822,7 +902,7 @@
       </ul>
 
       <div class="rights-box">
-        <strong>Права и источники иллюстраций (в PDF-версии).</strong> Текст статьи распространяется
+        <strong>Права и источники иллюстраций.</strong> Текст статьи распространяется
         на условиях лицензии <strong>CC BY 4.0</strong>, если не указано иное. Изображение рис. 1а
         (фрагмент фотографии <em>Crete -Phaistos disk - side B.JPG</em>, автор PRA, Wikimedia Commons)
         воспроизводится с кадрированием и увеличением по условиям исходной лицензии <strong>CC BY 1.0</strong>.
@@ -901,7 +981,6 @@
 
       <p>
         Русская веб-версия соответствует исследованию, опубликованному на английском языке как Version v1 на Zenodo.
-        Иллюстрации (рис. 1а, 1б и рис. 2) встроены в русскую PDF-версию.
       </p>
 
       <div class="materials-actions">
